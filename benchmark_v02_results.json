@@ -1,0 +1,78 @@
+{
+  "seeds": [
+    11,
+    23,
+    37,
+    41,
+    59
+  ],
+  "tasks_per_seed_scenario": 80,
+  "history_window": 12,
+  "scenarios": {
+    "stable_A": {
+      "attempts_each_arm": 400,
+      "fixed_first_accuracy_pct": 88.0,
+      "memory_accuracy_pct": 86.75,
+      "difference_pp": -1.25,
+      "memory_seed_range_pct": [
+        81.25,
+        90.0
+      ],
+      "best_fixed_hindsight_pct": 88.0,
+      "second_half_fixed_pct": 87.5,
+      "second_half_memory_pct": 87.5
+    },
+    "stable_B": {
+      "attempts_each_arm": 400,
+      "fixed_first_accuracy_pct": 17.25,
+      "memory_accuracy_pct": 81.25,
+      "difference_pp": 64.0,
+      "memory_seed_range_pct": [
+        80.0,
+        83.75
+      ],
+      "best_fixed_hindsight_pct": 82.75,
+      "second_half_fixed_pct": 18.0,
+      "second_half_memory_pct": 82.0
+    },
+    "drift": {
+      "attempts_each_arm": 400,
+      "fixed_first_accuracy_pct": 53.25,
+      "memory_accuracy_pct": 76.5,
+      "difference_pp": 23.25,
+      "memory_seed_range_pct": [
+        72.5,
+        81.25
+      ],
+      "best_fixed_hindsight_pct": 53.25,
+      "second_half_fixed_pct": 18.0,
+      "second_half_memory_pct": 67.0
+    },
+    "noise": {
+      "attempts_each_arm": 400,
+      "fixed_first_accuracy_pct": 47.5,
+      "memory_accuracy_pct": 47.75,
+      "difference_pp": 0.25,
+      "memory_seed_range_pct": [
+        38.75,
+        53.75
+      ],
+      "best_fixed_hindsight_pct": 54.5,
+      "second_half_fixed_pct": 50.5,
+      "second_half_memory_pct": 49.5
+    },
+    "two_scopes": {
+      "attempts_each_arm": 400,
+      "fixed_first_accuracy_pct": 52.25,
+      "memory_accuracy_pct": 84.75,
+      "difference_pp": 32.5,
+      "memory_seed_range_pct": [
+        78.75,
+        93.75
+      ],
+      "best_fixed_hindsight_pct": 87.75,
+      "second_half_fixed_pct": 51.5,
+      "second_half_memory_pct": 90.5
+    }
+  }
+}
